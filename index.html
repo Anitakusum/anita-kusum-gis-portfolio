@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anita Kusum Purty | GIS Portfolio</title>
+<style>
+:root {
+  --navy:#10243a;
+  --blue:#2878c8;
+  --light:#f3f7fb;
+  --text:#263548;
+}
+* {box-sizing:border-box; scroll-behavior:smooth;}
+body {
+  margin:0; font-family:Arial,sans-serif;
+  color:var(--text); background:var(--light);
+  line-height:1.7;
+}
+header {
+  background:var(--navy); color:white;
+  padding:22px 8%; display:flex;
+  justify-content:space-between; align-items:center;
+  flex-wrap:wrap; gap:15px;
+}
+header h2 {margin:0; font-size:21px;}
+nav a {
+  color:white; text-decoration:none;
+  margin-left:18px; font-size:14px;
+}
+.hero {
+  padding:100px 8%; color:white;
+  background:linear-gradient(120deg,#10243a,#216ca2);
+}
+.hero h1 {font-size:clamp(36px,6vw,58px);line-height:1.15;margin:0;}
+.hero p {font-size:19px;max-width:700px;color:#e0edf7;}
+.btn {
+  display:inline-block; padding:12px 22px;
+  background:white; color:var(--navy);
+  text-decoration:none; border-radius:5px;
+  font-weight:bold; margin-top:15px;
+}
+section {padding:65px 8%;}
+h2.section-title {font-size:30px;color:var(--navy);margin-top:0;}
+.about {background:white;}
+.skills {
+  display:flex;flex-wrap:wrap;gap:12px;
+}
+.skills span {
+  background:#e1edf8;padding:9px 15px;
+  border-radius:5px;font-size:14px;
+}
+.projects {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:22px;
+}
+.card {
+  background:white;padding:24px;border-radius:9px;
+  border:1px solid #e2e9f0;
+  box-shadow:0 5px 18px rgba(20,45,70,.05);
+}
+.card h3 {color:#216ca2;margin-top:0;}
+.card p {font-size:14px;}
+.tag {color:#2878c8;font-size:12px;font-weight:bold;}
+.contact {background:var(--navy);color:white;}
+.contact h2 {color:white;}
+.contact a {color:#9ed4ff;}
+footer {
+  background:#091a2b;color:#bdc9d5;
+  padding:20px 8%;text-align:center;font-size:13px;
+}
+@media(max-width:600px) {
+ header {padding:20px 5%;}
+ nav a {margin:0 9px 0 0;}
+ section,.hero {padding:55px 6%;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>Anita Kusum Purty</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>GIS ANALYST | REMOTE SENSING | GEOSPATIAL ANALYTICS</p>
+  <h1>Mapping Data.<br>Understanding Our World.</h1>
+  <p>
+    Geospatial professional with 5+ years of experience
+    in GIS, remote sensing, spatial analysis,
+    environmental mapping and geospatial research.
+  </p>
+  <a class="btn" href="#projects">Explore My Projects</a>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a GIS and Remote Sensing professional with an
+    academic background in Geography and Geoinformatics.
+    My work focuses on transforming spatial data into
+    meaningful insights for environmental assessment,
+    urban research, land-use planning and natural
+    resource management.
+  </p>
+  <p>
+    I work with satellite imagery, spatial databases,
+    thematic mapping, geospatial analysis and
+    remote sensing workflows.
+  </p>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills">
+    <span>ArcGIS Pro</span><span>ArcMap</span>
+    <span>QGIS</span><span>Google Earth Engine</span>
+    <span>ERDAS Imagine</span><span>ENVI</span>
+    <span>Python</span><span>SQL</span><span>R</span>
+    <span>PostGIS</span><span>Remote Sensing</span>
+    <span>Sentinel-1 / Sentinel-2</span>
+    <span>Landsat</span><span>NDVI Analysis</span>
+    <span>LULC Mapping</span><span>HEC-RAS 2D</span>
+    <span>Drone Mapping</span><span>Photogrammetry</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <span class="tag">ENVIRONMENTAL GIS</span>
+      <h3>Biodiversity Assessment – UltraTech Cement</h3>
+      <p>
+        GIS and remote sensing thematic mapping for
+        biodiversity assessment across three project
+        locations in India, including LULC, NDVI,
+        drainage and vegetation analysis.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="tag">URBAN GIS</span>
+      <h3>Slum Atlas 2.0 – Pune</h3>
+      <p>
+        Spatial mapping and GIS analysis supporting
+        urban research and informal settlement
+        documentation in Pune and Pimpri-Chinchwad.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="tag">LAND USE / LAND COVER</span>
+      <h3>Historical LULC – Pune</h3>
+      <p>
+        Multi-temporal land-use and land-cover
+        analysis from 1990 to 2022 to understand
+        urban growth and landscape transformation.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="tag">HYDROLOGICAL MODELLING</span>
+      <h3>Flood Modelling – HEC-RAS 2D</h3>
+      <p>
+        Geospatial terrain preparation, mesh
+        development and flood inundation and
+        velocity analysis workflows.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="tag">REMOTE SENSING RESEARCH</span>
+      <h3>Bhutan GLOF Research</h3>
+      <p>
+        Research interest in satellite-based
+        monitoring of glacial lakes and
+        glacial lake outburst flood risk.
+      </p>
+    </div>
+
+    <div class="card">
+      <span class="tag">PHOTOGRAMMETRY</span>
+      <h3>Drone Mapping & 3D Data</h3>
+      <p>
+        Drone mapping, photogrammetry,
+        point-cloud processing and spatial
+        data quality workflows.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let's Connect</h2>
+  <p>Interested in GIS, Remote Sensing, GeoAI,
+     environmental research and geospatial collaboration.</p>
+  <p>Email: <a href="mailto:anitakusum6@gmail.com">
+    anitakusum6@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/">
+    Add your LinkedIn profile</a></p>
+  <p>GitHub: <a href="https://github.com/">
+    Add your GitHub profile</a></p>
+</section>
+
+<footer>
+  © 2026 Anita Kusum Purty | GIS & Geospatial Analytics Portfolio
+</footer>
+
+</body>
+</html>
